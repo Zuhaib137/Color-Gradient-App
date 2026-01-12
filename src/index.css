@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+button {
+    padding: 5px;
+    border: 1px solid;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 70px;
+}
